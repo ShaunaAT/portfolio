@@ -24,7 +24,7 @@ export default function ContactPage() {
             href="https://github.com/ShaunaAT"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-button text-buttonText font-bold px-6 py-3 rounded-xl hover:opacity-90 transition"
+            className="px-6 py-3 rounded-full border border-paragraph text-paragraph hover:bg-paragraph hover:text-background"
             >
             GitHub
             </a>
@@ -33,7 +33,7 @@ export default function ContactPage() {
             href="https://www.linkedin.com/in/shauna-tuinstra/"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-button text-buttonText font-bold px-6 py-3 rounded-xl hover:opacity-90 transition"
+            className="px-6 py-3 rounded-full border border-paragraph text-paragraph hover:bg-paragraph hover:text-background"
             >
             LinkedIn
             </a>

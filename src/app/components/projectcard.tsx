@@ -24,13 +24,13 @@ export default function ProjectCard({ title, description, link, icon }: ProjectC
         <h3 className="text-xl font-semibold text-headline">{title}</h3>
       </div>
 
-      <p className="text-paragraph flex-grow">{description}</p>
+      <p className="text-headline flex-grow">{description}</p>
 
       <Link
         href={link}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-4 inline-block px-4 py-2 rounded-full bg-button text-button-text hover:brightness-95"
+        className="mt-4 inline-block px-4 py-2 rounded-full border border-paragraph text-paragraph hover:bg-paragraph hover:text-background"
       >
         View Project
       </Link>

@@ -11,7 +11,7 @@ const projects = [
     title: "Campsite Scan",
     description: "Exploring lightweight computer vision models and datasets for forest fire risk detection at campsites.",
     link: "/projects/campsite",
-    icon: "/portfolio/campsite-icon__2_.png"
+    icon: "/portfolio/campsite-icon.png"
   },
   {
     title: "Sorting Visualizer",

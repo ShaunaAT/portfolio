@@ -22,7 +22,7 @@ export default function Sorting() {
             href="https://shaunaat.github.io/sorting-visualizer/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-button text-buttonText font-bold px-6 py-3 rounded-xl hover:opacity-90 transition"
+            className="px-6 py-3 rounded-full border border-paragraph text-paragraph hover:bg-paragraph hover:text-background"
           >
             View Live Project
           </a>
