@@ -246,9 +246,9 @@ export default function Campsite() {
 
         <p className="text-lg leading-relaxed mb-8">
           Additionally, our labeling methods were rather simple, consisting only of 
-          labels for "fire", "smoke", and "safe" areas and bounding boxes which created 
+          labels for &quot;fire&quot;, &quot;smoke&quot;, and &quot;safe&quot; areas and bounding boxes which created 
           difficulty in clearly and consistently localizing fire and smoke which have 
-          fluid shapes and often lack clear boundaries. The "fire" label encompassed 
+          fluid shapes and often lack clear boundaries. The &quot;fire&quot; label encompassed 
           various fire indicators including burning flames and smoldering embers. 
           Decomposing the hazardous labels into more specialized types of hazards (such 
           as the rank system used by <a 
@@ -312,8 +312,8 @@ export default function Campsite() {
           rel="noopener noreferrer"
           className="text-highlight font-medium hover:opacity-80 transition"
         >
-          B.L. Lawrence and E. de Lemmus, "Using computer vision to classify, locate and segment 
-          fire behavior in UAS-captured images," Science of Remote Sensing, Volume 10, 2024, doi: 
+          B.L. Lawrence and E. de Lemmus, &quot;Using computer vision to classify, locate and segment 
+          fire behavior in UAS-captured images,&quot; Science of Remote Sensing, Volume 10, 2024, doi: 
           10.1016/j.srs.2024.100167.
         </a>
       </p>
@@ -325,8 +325,8 @@ export default function Campsite() {
           rel="noopener noreferrer"
           className="text-highlight font-medium hover:opacity-80 transition"
         >
-          W. Lin, "YOLO-Green: A Real-Time Classification and Object Detection Model 
-          Optimized for Waste Management," 2021 IEEE International Conference on Big 
+          W. Lin, &quot;YOLO-Green: A Real-Time Classification and Object Detection Model 
+          Optimized for Waste Management,&quot; 2021 IEEE International Conference on Big 
           Data (Big Data), Orlando, FL, USA, 2021, pp. 51-57, doi: 
           10.1109/BigData52589.2021.9671821. 
 
@@ -340,8 +340,8 @@ export default function Campsite() {
           rel="noopener noreferrer"
           className="text-highlight font-medium hover:opacity-80 transition"
         >
-          J. Liu, D. Wu, C. C. Hellevik and H. Wang, "PlastOPol: A Collaborative 
-          Data-driven Solution for Marine Litter Detection and Monitoring," 2023 
+          J. Liu, D. Wu, C. C. Hellevik and H. Wang, &quot;PlastOPol: A Collaborative 
+          Data-driven Solution for Marine Litter Detection and Monitoring,&quot; 2023 
           IEEE International Conference on Industrial Technology (ICIT), Orlando, 
           FL, USA, 2023, pp. 1-6, doi: 10.1109/ICIT58465.2023.10143112.
 
@@ -355,8 +355,8 @@ export default function Campsite() {
           rel="noopener noreferrer"
           className="text-highlight font-medium hover:opacity-80 transition"
         >
-          S. Wu and L. Zhang, "Using Popular Object Detection Methods for Real Time 
-          Forest Fire Detection," 2018 11th International Symposium on Computational 
+          S. Wu and L. Zhang, &quot;Using Popular Object Detection Methods for Real Time 
+          Forest Fire Detection,&quot; 2018 11th International Symposium on Computational 
           Intelligence and Design (ISCID), Hangzhou, China, 2018, pp. 280-284, doi: 
           10.1109/ISCID.2018.00070.
         </a>
