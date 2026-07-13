@@ -24,40 +24,34 @@ export default function BridgeMedAI() {
       </p>
 
       <p className="text-lg leading-relaxed mb-6">
-        <strong>Approach:</strong> Healthcare data is currently fragmented and {' '}
-        <a
+        <strong>Approach:</strong> Healthcare data is currently fragmented and <a
           href="https://www.cfp.ca/content/60/4/392"
           target="_blank"
           rel="noopener noreferrer"
           className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
         >
           siloed
-        </a> 
-        {' '} with some records scattered across different electronic medical record (EMR) 
+        </a> with some records scattered across different electronic medical record (EMR) 
         systems and others existing only as paper files. Hospitals, labs and clinics 
-        use different software systems like {' '}
-        <a
+        use different software systems like <a
           href="https://www.definitivehc.com/blog/top-canadian-hospitals-ehr-vendors"
           target="_blank"
           rel="noopener noreferrer"
           className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
         >
           Epic, Cerner, Meditech and others
-        </a> 
-        {' '} which 
+        </a> which 
         closely guard proprietary approaches, leading to fragmented patient information 
         which is difficult to collate. These systems technically implement data sharing 
         standards such as Health Level Seven (HL7) and Fast Healthcare Interoperability 
-        Resources (FHIR), but implementations and consistency vary dramatically. The {' '} 
-        <a
+        Resources (FHIR), but implementations and consistency vary dramatically. The <a
           href="https://www.ejbi.org/scholarly-articles/interoperable-ehr-systems--challenges-standards-and-solutions.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
         >
           lack of interoperability
-        </a> 
-        {' '} prevents access to full patient histories and can lead 
+        </a> prevents access to full patient histories and can lead 
         to negative patient impacts like duplicated tests and treatment delays. 
 
       </p>
@@ -79,16 +73,14 @@ export default function BridgeMedAI() {
         the data is fed to a pipeline consisting of two main phases. In the first phase, 
         natural language processing (NLP) and named entity recognition (NER) are used to 
         identify and extract key medical concepts even when phrased inconsistently across 
-        records. The second phase incorporates {' '}
-        <a
+        records. The second phase incorporates <a
           href="https://www.jmir.org/2024/1/e56614"
           target="_blank"
           rel="noopener noreferrer"
           className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
         >
           large language models
-        </a> 
-        {' '} enhanced with 
+        </a> enhanced with 
         retrieval augmented generation (RAG) and trained on clinical and biomedical datasets 
         to pull external clinical knowledge to interpret context and semantically link related 
         terms. Extracting standardized clinical insights from these unstructured texts would 

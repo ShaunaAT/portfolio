@@ -31,8 +31,7 @@ export default function Campsite() {
           lightning strikes, a common cause of wildfires, while extreme heat dries
           out the environment. Together, these conditions are making natural 
           ecosystems and adjacent urban areas more vulnerable to forest  
-          fires and less resilient in their aftermath. {' '}
-          <a
+          fires and less resilient in their aftermath. <a
             href="https://climateinstitute.ca/news/fact-sheet-wildfires/"
             target="_blank"
             rel="noopener noreferrer"
@@ -67,38 +66,32 @@ export default function Campsite() {
         </p>
 
         <p className="text-lg leading-relaxed mb-6">
-          Based on prior work by {' '}
-          <a
+          Based on prior work by <a
             href="https://ieeexplore.ieee.org/document/9671821"
             target="_blank"
             rel="noopener noreferrer"
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
             Wesley Lin
-          </a>
-          {' '} demonstrating the effectiveness of 
-          fine-tuning YOLO models for waste detection and management and {' '}
-          <a
+          </a> demonstrating the effectiveness of 
+          fine-tuning YOLO models for waste detection and management and <a
             href="https://ieeexplore.ieee.org/document/8695482"
             target="_blank"
             rel="noopener noreferrer"
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
             Wu and Zhang
-          </a> 
-          's demonstration of utilizing YOLO models for real-time forest 
+          </a>'s demonstration of utilizing YOLO models for real-time forest 
           fire detection with smoke classification and dynamic fire area analysis, 
           we decided to focus our approach on a pre-trained YOLOv4-tiny model. 
-          This model was pre-trained on the {' '}
-          <a
+          This model was pre-trained on the <a
             href="https://cocodataset.org/#home"
             target="_blank"
             rel="noopener noreferrer"
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
             COCO
-          </a>
-          {' '} dataset, which consists of over 
+          </a> dataset, which consists of over 
           200,000 images spanning 80 categories of common objects. Using a 
           pre-trained model allowed us to accelerate the initial phase of model 
           training and dedicate more effort to creating and refining our dataset. 
@@ -145,25 +138,21 @@ export default function Campsite() {
 
         <p className="text-lg leading-relaxed mb-8">
           <strong>Results: </strong> We prioritized two metrics in evaluating model 
-          performance, {' '}
-          <a
+          performance, <a
             href="https://www.v7darwin.com/blog/mean-average-precision"
             target="_blank"
             rel="noopener noreferrer"
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
             mean Average Precision
-          </a>
-          {' '} (mAP) and {' '}
-          <a
+          </a> (mAP) and <a
             href="https://www.v7darwin.com/blog/intersection-over-union-guide"
             target="_blank"
             rel="noopener noreferrer"
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
             Intersection over Union
-          </a>
-          {' '} (IoU). 
+          </a> (IoU). 
           mAP represents the average precision across all classes at different recall 
           levels, providing a comprehensive view of model accuracy. A higher mAP score
           indicates higher accuracy. IoU is a sub metric of mAP which measures object 
@@ -262,8 +251,7 @@ export default function Campsite() {
           fluid shapes and often lack clear boundaries. The "fire" label encompassed 
           various fire indicators including burning flames and smoldering embers. 
           Decomposing the hazardous labels into more specialized types of hazards (such 
-          as the rank system used by {' '}   
-          <a 
+          as the rank system used by <a 
             href="https://www.sciencedirect.com/science/article/pii/S2666017224000518"
             target="_blank"
             rel="noopener noreferrer"
@@ -281,8 +269,7 @@ export default function Campsite() {
           forgotten items. Transforming the dataset into an online, collaborative community 
           platform could be instrumental in the development of an evolving dataset which 
           improves data quality and variety. Such an approach has already been investigated 
-          for its effectiveness in {' '}
-          <a
+          for its effectiveness in <a
             href="https://ieeexplore.ieee.org/abstract/document/10143112?casa_token=BwkbBrpzsXwAAAAA:Mp77KEG-GIRa_SKsDbHh8eg2urB5zQXIwTOnR62a6hiB5U0vww7cdbNxCszt6B58mDehzl_myqJt"
             target="_blank"
             rel="noopener noreferrer"
