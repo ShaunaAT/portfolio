@@ -9,7 +9,7 @@ export default function Hero() {
         Hi, I&apos;m Shauna.
       </h1>
       <p className="mt-4 text-lg text-headline">
-        I'm an AI graduate student interested in AI safety, an amateur potter and an avid baker.
+        I&apos;m an AI graduate student interested in AI safety, an amateur potter and an avid baker.
       </p>
       <div className="mt-8 flex justify-center gap-4">
         <Link

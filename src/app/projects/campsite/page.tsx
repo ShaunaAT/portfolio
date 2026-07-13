@@ -21,7 +21,7 @@ export default function Campsite() {
               rel="noopener noreferrer"
               className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
             >
-              Queen’s MuLab
+              Queen&apos;s MuLab
             </a> 
             )
         </p>
@@ -37,7 +37,7 @@ export default function Campsite() {
             rel="noopener noreferrer"
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
-            2023 marked Canada's most devastating forest fire season on record
+            2023 marked Canada&apos;s most devastating forest fire season on record
           </a>
           , with nearly 16.5 million 
           hectares of land consumed by fire. While natural causes are often to 
@@ -81,7 +81,7 @@ export default function Campsite() {
             className="text-paragraph underline decoration-dotted underline-offset-4 decoration-paragraph/50 hover:text-highlight hover:decoration-highlight transition"
           >
             Wu and Zhang
-          </a>'s demonstration of utilizing YOLO models for real-time forest 
+          </a>&apos;s demonstration of utilizing YOLO models for real-time forest 
           fire detection with smoke classification and dynamic fire area analysis, 
           we decided to focus our approach on a pre-trained YOLOv4-tiny model. 
           This model was pre-trained on the <a
@@ -201,7 +201,7 @@ export default function Campsite() {
         </p>
 
         <p className="text-lg leading-relaxed mb-8">
-          V2's increased mAP suggests that the model benefited from the increase in 
+          V2&apos;s increased mAP suggests that the model benefited from the increase in 
           diversity and quantity of training images, enhancing its ability to generalize. 
           However, the IoU and examination of some sample predictions showed that the bounding 
           boxes were often less tightly bound to objects and did not fully capture the 
@@ -210,13 +210,13 @@ export default function Campsite() {
         </p>
 
         <p className="text-lg leading-relaxed mb-8">
-          V3's slight reduction in performance from V2 is likely due to the increased 
+          V3&apos;s slight reduction in performance from V2 is likely due to the increased 
           complexity from the introduction of dual labeling. The new labeling strategy 
           required that the model label more extensive areas, which can affect IoU 
           measurements significantly, especially if large safe zones are only partially 
           classified while hazards are accurately detected. Example model predictions 
           showed proficiency in tightly bounding identified hazards. Despite the lower 
-          score, this suggests that V3 of the dataset may have improved the model's scene 
+          score, this suggests that V3 of the dataset may have improved the model&apos;s scene 
           interpretation and increased its knowledge of varied real-world scenarios.
 
         </p>
@@ -237,8 +237,8 @@ export default function Campsite() {
         <p className="text-lg leading-relaxed mb-8">
           <strong>Reflections: </strong> To further enhance model effectiveness and 
           generalization, it is crucial to address the limitations of our current 
-          dataset's scope. The DSLR images were collected from a single location 
-          and during one season, so the model's knowledge of diverse environmental 
+          dataset&apos;s scope. The DSLR images were collected from a single location 
+          and during one season, so the model&apos;s knowledge of diverse environmental 
           conditions is constrained. To mitigate this, further images from a variety 
           of campsites across differing seasons and weather conditions must be collected.
 
