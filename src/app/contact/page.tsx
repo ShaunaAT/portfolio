@@ -1,5 +1,7 @@
 
 export default function ContactPage() {
+  const email = "shaunatuinstra@gmail.com";
+
   return (
     <main className="max-w-3xl mx-auto px-6 py-24 text-center">
 
@@ -9,22 +11,22 @@ export default function ContactPage() {
         or just say hi, I’d love to hear from you!   
         </p>
 
-        <div className="border-2 border-highlight rounded-xl p-6 mb-8 text-center">
-            <p className="text-headline font-semibold">Email me at</p>
-            <a
-                href="mailto:shaunatuinstra@gmail.com"
-                className="text-xl text-highlight font-bold hover:opacity-80 transition"
-            >
-                shaunatuinstra@gmail.com
-            </a>
-        </div>
+        <div className="border-2 border-highlight rounded-xl p-6 mb-8 max-w-md mx-auto text-center">
+        <p className="text-headline font-semibold">Email me at</p>
+        
+          <a href={`mailto:${email}`}
+          className="text-xl text-highlight font-bold hover:opacity-80 transition">
+        
+          {email}
+        </a>
+      </div>
 
         <div className="flex gap-6 items-center justify-center">
             <a
             href="https://github.com/ShaunaAT"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-6 py-3 rounded-full border border-paragraph text-paragraph hover:bg-paragraph hover:text-background"
+            className="px-6 py-3 rounded-full bg-paragraph text-background hover:bg-tertiary hover:text-background hover:-translate-y-0.5"
             >
             GitHub
             </a>
@@ -33,7 +35,7 @@ export default function ContactPage() {
             href="https://www.linkedin.com/in/shauna-tuinstra/"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-6 py-3 rounded-full border border-paragraph text-paragraph hover:bg-paragraph hover:text-background"
+            className="px-6 py-3 rounded-full bg-paragraph text-background hover:bg-tertiary hover:text-background hover:-translate-y-0.5"
             >
             LinkedIn
             </a>
