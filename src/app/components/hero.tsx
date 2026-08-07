@@ -8,7 +8,7 @@ export default function Hero() {
         Hi, I&apos;m Shauna.
       </h1>
       <p className="mt-4 text-lg text-headline">
-        I&apos;m an incoming graduate student interested in making AI safe, pottery, and various baked goods.
+        I&apos;m an incoming graduate student interested in making safe AI, pottery, and various baked goods.
       </p>
       <div className="mt-8 flex justify-center gap-4">
         <Link
