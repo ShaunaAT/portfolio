@@ -15,7 +15,7 @@ export default function Home() {
           Reach me at{" "}
           <a
             href="mailto:shaunatuinstra@gmail.com"
-            className="text-highlight font-semibold hover:opacity-80"
+            className="text-paragraph font-semibold hover:opacity-80"
           >
             shaunatuinstra@gmail.com
           </a>{" "}

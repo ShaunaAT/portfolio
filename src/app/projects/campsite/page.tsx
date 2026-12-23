@@ -310,7 +310,7 @@ export default function Campsite() {
           href="https://www.sciencedirect.com/science/article/pii/S2666017224000518"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-highlight font-medium hover:opacity-80 transition"
+          className="text-paragraph font-medium hover:opacity-80 transition"
         >
           B.L. Lawrence and E. de Lemmus, &quot;Using computer vision to classify, locate and segment 
           fire behavior in UAS-captured images,&quot; Science of Remote Sensing, Volume 10, 2024, doi: 
@@ -323,7 +323,7 @@ export default function Campsite() {
           href="https://ieeexplore.ieee.org/document/9671821/citations#citations"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-highlight font-medium hover:opacity-80 transition"
+          className="text-paragraph font-medium hover:opacity-80 transition"
         >
           W. Lin, &quot;YOLO-Green: A Real-Time Classification and Object Detection Model 
           Optimized for Waste Management,&quot; 2021 IEEE International Conference on Big 
@@ -338,7 +338,7 @@ export default function Campsite() {
           href="https://ieeexplore.ieee.org/abstract/document/10143112?casa_token=BwkbBrpzsXwAAAAA:Mp77KEG-GIRa_SKsDbHh8eg2urB5zQXIwTOnR62a6hiB5U0vww7cdbNxCszt6B58mDehzl_myqJt"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-highlight font-medium hover:opacity-80 transition"
+          className="text-paragraph font-medium hover:opacity-80 transition"
         >
           J. Liu, D. Wu, C. C. Hellevik and H. Wang, &quot;PlastOPol: A Collaborative 
           Data-driven Solution for Marine Litter Detection and Monitoring,&quot; 2023 
@@ -353,7 +353,7 @@ export default function Campsite() {
           href="https://ieeexplore.ieee.org/document/8695482"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-highlight font-medium hover:opacity-80 transition"
+          className="text-paragraph font-medium hover:opacity-80 transition"
         >
           S. Wu and L. Zhang, &quot;Using Popular Object Detection Methods for Real Time 
           Forest Fire Detection,&quot; 2018 11th International Symposium on Computational 

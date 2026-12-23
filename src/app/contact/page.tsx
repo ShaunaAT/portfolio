@@ -15,7 +15,7 @@ export default function ContactPage() {
         <p className="text-headline font-semibold">Email me at</p>
         
           <a href={`mailto:${email}`}
-          className="text-xl text-highlight font-bold hover:opacity-80 transition">
+          className="text-xl text-paragraph font-bold hover:opacity-80 transition">
         
           {email}
         </a>

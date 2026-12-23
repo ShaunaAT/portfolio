@@ -3,12 +3,12 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="max-w-3xl mx-auto text-center py-24 bg-background">
-      <h1 className="text-5xl font-extrabold text-headline">
+    <section className="max-w-3xl mx-auto px-6 text-center py-24 bg-background">
+      <h1 className="text-4xl sm:text-5xl font-extrabold text-headline">
         Hi, I&apos;m Shauna.
       </h1>
       <p className="mt-4 text-lg text-headline">
-        I&apos;m an incoming graduate student interested in making safe AI, pottery, and various baked goods.
+        I&apos;m a masters student in applied computing (MScAC) at the University of Toronto, interested in making safe AI, pottery, and various baked goods.
       </p>
       <div className="mt-8 flex justify-center gap-4">
         <Link
